@@ -1,0 +1,14 @@
+body{
+    padding: 10%;
+    font-size: 1.5rem;
+}
+/* 
+input,button{
+    font-size: inherit;
+} */
+
+p {
+    text-align: justify;
+    text-indent: 2em;
+    line-height: 1.3;
+}
